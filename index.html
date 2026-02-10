@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resort Website | CARLO ABANTE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">   
+  <link rel="stylesheet" href="style1.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar section-content">
+      <a href="#" class="nav-logo"> 
+        <h2 class="logo-text">  🌊 Jopat's Resort & Hotel</h2>
+      </a>
+      <ul class="nav-menu">
+        <button id="menu-close-button" class="fas fa-times"> </button>
+        <li class="nav-item">
+          <a href="#home" class="nav-link">Home</a> 
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a href="#gallery" class="nav-link">Gallery</a> <!-- Assuming you add a Testimonials section later -->
+        </li>
+        <li class="nav-item">
+          <a href="#testimonials" class="nav-link">Testimonials</a> <!-- Assuming you add a Gallery section later -->
+        </li>
+        <li class="nav-item">
+          <a href="#contact" class="nav-link">Contact Us</a> <!-- Assuming you add a Contact section later -->
+        </li> 
+      </ul>
+      <button class="login-btn">ADMIN</button>
+      <button id="menu-open-button" class="fas fa-bars"> </button>
+    </nav>
+  </header>
+  
+  <main>
+    <!--Hero section (Home) -->
+   <section id="home" class="hero-section"> 
+  <div class="home-bg-slider">
+    <div class="bg-slide" style="background-image: url('jopats5.jpg');"></div>
+    <div class="bg-slide" style="background-image: url('u2.jpg');"></div>
+    <div class="bg-slide" style="background-image: url('jopats3.jpg');"></div>
+  </div>
+      <div class="section-content">
+        <div class="hero-details">
+          <h2 class="title">Best Resort</h2>
+          <h3 class="subtitle">Make Every Moment Count and Create Memories That Last a Lifetime!</h3>
+          <p class="description">Welcome to our paradise. Discover the perfect setting for laughter, love, and stories youll cherish for years to come.</p>
+          <a href="#" class="button Reserve-now">Reserve now</a>
+          <a href="#" class="button contact-us">Contact us</a>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="jopats.png" alt="Hero" class="hero-image">
+        </div>
+        </div>
+        </section>
+
+         <!--About section -->
+    <section id="about" class="about-section">
+      <div class="section-content">
+        <div class="about-image-wrapper">
+          <img src="carlo.jpg" alt="About" class="about-image">
+        </div>
+        <div class="about-details">
+          <h2 class="section-title">About Us</h2>
+          <p class="text">Welcome to RAMscape Paradise Integrated Farm. At RAMscape Paradise, we believe that nature is the ultimate healer. Our integrated farm is more than just a source of fresh produce; it is a lush sanctuary designed to reconnect you with the earth. By harmonizing livestock, fruit orchards, and sustainable agriculture, we've created a thriving ecosystem where every element works in balance. Whether you're here to learn about modern farming, enjoy our fresh harvests, or simply breathe in the mountain air, RAMscape Paradise is your home away from home.</p>
+           <div class="social-link-list">
+          <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+         <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>  
+        </div>
+        </div>
+      </div>
+    </section>
+        
+    
+<section id="gallery" class="gallery-section">
+  <div class="section-content">
+    <h2 class="section-title">Our Gallery</h2>
+  </div>
+
+  <div class="gallery-container">
+    <div class="gallery-wrapper">
+      <div class="gallery-item"><img src="jopats1.jpg" alt="Gallery 1"></div>
+      <div class="gallery-item"><img src="jopats2.jpg" alt="Gallery 2"></div>
+      <div class="gallery-item"><img src="jopats3.jpg" alt="Gallery 3"></div>
+      <div class="gallery-item"><img src="jopats4.jpg" alt="Gallery 4"></div>
+      <div class="gallery-item"><img src="jopats5.jpg" alt="Gallery 5"></div>
+      <div class="gallery-item"><img src="jopats6.jpg" alt="Gallery 6"></div>
+      <div class="gallery-item"><img src="jopats7.jpg" alt="Gallery 7"></div>
+      <div class="gallery-item"><img src="jopats8.jpg" alt="Gallery 8"></div>
+      <div class="gallery-item"><img src="jopats9.jpg" alt="Gallery 9"></div>
+      <div class="gallery-item"><img src="j1.jpg" alt="Gallery 10"></div>
+      <div class="gallery-item"><img src="j2.jpg" alt="Gallery 11"></div>
+      <div class="gallery-item"><img src="j3.jpg" alt="Gallery 12"></div>
+      
+      <div class="gallery-item"><img src="jopats1.jpg" alt="Gallery 1"></div>
+      <div class="gallery-item"><img src="jopats2.jpg" alt="Gallery 2"></div>
+      <div class="gallery-item"><img src="jopats3.jpg" alt="Gallery 3"></div>
+      <div class="gallery-item"><img src="jopats4.jpg" alt="Gallery 4"></div>
+      <div class="gallery-item"><img src="jopats5.jpg" alt="Gallery 5"></div>
+      <div class="gallery-item"><img src="jopats6.jpg" alt="Gallery 6"></div>
+      <div class="gallery-item"><img src="jopats7.jpg" alt="Gallery 7"></div>
+      <div class="gallery-item"><img src="jopats8.jpg" alt="Gallery 8"></div>
+      <div class="gallery-item"><img src="jopats9.jpg" alt="Gallery 9"></div>
+      <div class="gallery-item"><img src="j1.jpg" alt="Gallery 10"></div>
+      <div class="gallery-item"><img src="j2.jpg" alt="Gallery 11"></div>
+      <div class="gallery-item"><img src="j3.jpg" alt="Gallery 12"></div>
+    </div>
+  </div>
+
+  <div id="lightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div id="caption"></div>
+  </div>
+</section>
+
+    <!-- Testimonials section -->
+<section id="testimonials" class="testimonials-section">
+  <div class="section-content">
+    <h2 class="section-title">What Our Guests Say</h2>
+    
+    <div class="testimonials-wrapper">
+      
+      
+      <button id="prev-slide" class="slide-button">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <div class="testimonials-container" id="testimonial-slider">
+        
+        <div class="testimonial">
+          <img src="car1.jpg" alt="Guest 1" class="testimonial-image">
+          <p class="testimonial-text">"An unforgettable experience! The farm's beauty and fresh air rejuvenated my soul. Highly recommend!"</p>
+            <div class="testimonial-stars">★★★★★</div>
+          <h4 class="testimonial-name">- John Carlo Abante</h4>
+        </div>
+
+        <div class="testimonial">
+          <img src="c2.jpg" alt="Guest 2" class="testimonial-image">
+          <p class="testimonial-text">"The integrated farm is a masterpiece. Learning about sustainable practices was eye-opening. Will visit again!"</p>
+          <div class="testimonial-stars">★★★★★</div>
+          <h4 class="testimonial-name">- John Carlo Abante</h4>
+        </div>
+
+        <div class="testimonial">
+          <img src="c3.jpg" alt="Guest 3" class="testimonial-image">
+          <p class="testimonial-text">"Peaceful and serene. The mountain views and fresh produce made our stay perfect. Thank you, RAMscape!"</p>
+          <div class="testimonial-stars">★★★★★</div>
+          <h4 class="testimonial-name">- John Carlo Abante</h4>
+        </div>
+
+        <div class="testimonial">
+          <img src="c4.jpg" alt="Guest 4" class="testimonial-image">
+          <p class="testimonial-text">"A true paradise! The balance of nature and hospitality is unmatched. Can't wait to come back."</p>
+          <div class="testimonial-stars">★★★★★</div>
+          <h4 class="testimonial-name">- John Carlo Abante</h4>
+        </div>
+
+        <div class="testimonial">
+          <img src="c5.jpg" alt="Guest 5" class="testimonial-image">
+          <p class="testimonial-text">"Incredible farm tour! The livestock and orchards are thriving. Felt connected to nature like never before."</p>
+          <div class="testimonial-stars">★★★★★</div>
+          <h4 class="testimonial-name">- John Carlo Abante</h4>
+        </div>
+
+        <div class="testimonial">
+          <img src="t1.jpg" alt="Guest 6" class="testimonial-image">
+          <p class="testimonial-text">"A true paradise! The balance of nature and hospitality is unmatched. Can't wait to come back."</p>
+          <div class="testimonial-stars">★★★★★</div>
+          <h4 class="testimonial-name">- Ryland Mabunga</h4>
+        </div>
+
+        <div class="testimonial">
+          <img src="t1.jpg" alt="Guest 7" class="testimonial-image">
+          <p class="testimonial-text">"A true paradise! The balance of nature and hospitality is unmatched. Can't wait to come back."</p>
+          <div class="testimonial-stars">★★★★★</div>
+          <h4 class="testimonial-name">- John Carlo Abante</h4>
+        </div>
+
+        <div class="testimonial">
+          <img src="t1.jpg" alt="Guest 8" class="testimonial-image">
+          <p class="testimonial-text">"A true paradise! The balance of nature and hospitality is unmatched. Can't wait to come back."</p>
+          <div class="testimonial-stars">★★★★★</div>
+          <h4 class="testimonial-name">- John Carlo Abante</h4>
+        </div>
+
+      </div> <button id="next-slide" class="slide-button">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+    </div> </div>
+</section>
+
+<!--carlo contact-->
+<section id="contact" class="contact-section">
+  <div class="section-content">
+    <h2 class="section-title">CONTACT US</h2>
+  
+
+    <div class="contact-container">
+      <div class="contact-info-side">
+        <ul class="contact-info-list">
+          <li class="contact-info">
+            <i class="fa-solid fa-location-crosshairs"></i>
+            <p>Brgy. Poblacion, Oriental Mindoro</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-solid fa-envelope"></i>
+            <p>JopatsResort&Hotel@gmail.com</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-solid fa-phone"></i>
+            <p>09291829802</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-solid fa-clock"></i>
+            <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-solid fa-clock"></i>
+            <p>Saturday: 10:00 AM - 3:00 PM</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-solid fa-clock"></i>
+            <p>Sunday: Closed</p>
+          </li>
+          <li class="contact-info">
+            <i class="fa-solid fa-globe"></i>
+            <p>www.jopatsresort&hotel.com</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact-form-side">
+        <form action="#" class="contact-form">
+          <div class="input-group">
+            <input type="text" placeholder="Your name" required>
+          </div>
+          <div class="input-group">
+            <input type="email" placeholder="Your email" required>
+          </div>
+          <div class="input-group">
+            <textarea placeholder="Your message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!--POP UP FORM -->
+        <div class="blur-bg-overlay"></div>
+  <div class="form-popup">
+    <span class="close-btn material-symbols-rounded"> X</span>
+    <div class="form-box login">
+        <div class="form-details">
+            <h2>Welcome Back
+              CARLO ABANTE!
+            </h2>
+            <p>Please log in using your personal information to stay connected with us</p>
+        </div>
+        <div class="form-content">
+            <h2>LOGIN</h2>
+            <form action="#">
+                <div class="input-field">
+                    <input type="text" required>
+                    <label>Email</label>
+                    </div>
+                    <div class="input-field">
+                      <input type="password" required>
+                      <label>Password</label>
+                    </div>
+                    <a href="#" class="forgot-pass">Forgot password?</a>
+                    <button type="submit">Log In</button>
+                    </form> 
+                    <div class="bottom-link">
+                      Dont have an account?
+                      <a href="#" id="signup-link">Signup</a>
+                    </div>
+        </div> 
+        </div> 
+        <div class="form-box signup">
+        <div class="form-details">
+            <h2>Create Account</h2>
+            <p>To become a using your personal information to stay connected with us</p>
+        </div>
+        <div class="form-content">
+            <h2>SIGNUP</h2>
+            <form action="#">
+                <div class="input-field">
+                    <input type="text" required>
+                    <label>Enter your email</label>
+                    </div>
+                     <div class="input-field">
+                      <input type="password" required>
+                      <label>Create password</label>
+                    </div>
+                    <div class="policy-text">
+                   <input type="checkbox" id="policy">
+                   <label for="policy">
+                    I agree the
+                    <a href="#">Terms & Conditions</a>
+                   </label>
+                   </div>
+                    <button type="submit">Sign Up</button>
+                    </form>
+                    <div class="bottom-link">
+                      Already have an account?
+                      <a href="#" id="login-link">Login</a>
+                    </div> 
+      </div>
+    </section>
+    
+
+
+
+    
+    <!-- Add more sections here as needed, e.g., Rooms, Gallery, etc., with IDs like id="rooms" -->
+  </main>
+
+  <section id="dashboard" style="display: none; height: 100vh; width: 100%; background: #f4f7f6; overflow: hidden;">
+    
+    <div class="sidebar" style="width: 250px; background: #3b141c; color: white; display: flex; flex-direction: column; padding: 20px;">
+        <h2 style="margin-bottom: 30px; font-size: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">Admin Panel</h2>
+        <ul style="list-style: none; flex-grow: 1;">
+            <li style="padding: 15px 0; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.05);"><i class="fas fa-chart-line"></i> Dashboard</li>
+            <li style="padding: 15px 0; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.05);"><i class="fas fa-bed"></i> Room Bookings</li>
+            <li style="padding: 15px 0; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.05);"><i class="fas fa-users"></i> Guests List</li>
+            <li style="padding: 15px 0; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.05);"><i class="fas fa-cog"></i> Settings</li>
+        </ul>
+        <button id="logout-btn" style="padding: 12px; background: #f3961c; color: #3b141c; border-radius: 8px; font-weight: bold; cursor: pointer; border: none;">Logout</button>
+    </div>
+
+    <div class="main-admin-content" style="flex-grow: 1; padding: 30px; overflow-y: auto;">
+        <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; background: none; position: static; width: 100%;">
+            <div>
+                <h1 style="color: #3b141c;">Welcome back, Carlo!</h1>
+                <p style="color: #666;">Here's what's happening at Jopat's Resort today.</p>
+            </div>
+            <img src="carlo.jpg" style="width: 50px; height: 50px; border-radius: 50%; border: 2px solid #3b141c;">
+        </header>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 30px;">
+            <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #3b141c;">
+                <h3 style="color: #888; font-size: 0.9rem;">Total Bookings</h3>
+                <p style="font-size: 1.8rem; font-weight: bold; color: #3b141c;">124</p>
+            </div>
+            <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #f3961c;">
+                <h3 style="color: #888; font-size: 0.9rem;">Active Guests</h3>
+                <p style="font-size: 1.8rem; font-weight: bold; color: #3b141c;">42</p>
+            </div>
+            <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid #2ca136;">
+                <h3 style="color: #888; font-size: 0.9rem;">Today's Revenue</h3>
+                <p style="font-size: 1.8rem; font-weight: bold; color: #3b141c;">₱15,250</p>
+            </div>
+        </div>
+
+        <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <h3 style="margin-bottom: 20px; color: #3b141c;">Recent Reservations</h3>
+            <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #f4f7f6;">
+                        <th style="padding: 12px; color: #666;">Guest Name</th>
+                        <th style="padding: 12px; color: #666;">Room Type</th>
+                        <th style="padding: 12px; color: #666;">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #f4f7f6;">
+                        <td style="padding: 12px;">Maria Santos</td>
+                        <td style="padding: 12px;">Deluxe Suite</td>
+                        <td style="padding: 12px;"><span style="background: #e6f4ea; color: #1e7e34; padding: 5px 10px; border-radius: 20px; font-size: 0.8rem;">Confirmed</span></td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #f4f7f6;">
+                        <td style="padding: 12px;">Juan Dela Cruz</td>
+                        <td style="padding: 12px;">Family Room</td>
+                        <td style="padding: 12px;"><span style="background: #fff4e5; color: #b05d00; padding: 5px 10px; border-radius: 20px; font-size: 0.8rem;">Pending</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            
+
+  
+  <script src="scripts.js" defer></script>
+</body>
+</html>
